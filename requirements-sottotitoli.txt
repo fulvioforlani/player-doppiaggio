@@ -1,0 +1,7 @@
+transformers>=5.27
+accelerate
+faster-whisper
+sentencepiece
+librosa
+soundfile
+numpy

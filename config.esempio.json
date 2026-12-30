@@ -1,0 +1,6 @@
+{
+ "python_testi": "C:/percorso/venv/Scripts/python.exe",
+ "modello_ascolto": "CohereLabs/cohere-transcribe-2.0",
+ "modelli_traduzione": ["gemma4:e4b", "gemma3:4b"],
+ "glossario": "glossario.txt"
+}

@@ -1,0 +1,24 @@
+# si pubblica solo quello che e' scritto qui
+*
+!.gitignore
+!README.md
+!LICENSE
+!requirements*.txt
+!config.esempio.json
+!icona.ico
+!player.pyw
+!multicam.py
+!vivi.py
+!sottotitoli_vivi.py
+!testi_base.py
+!config.py
+!migliora.py
+!qualita.py
+!sincronia.py
+!mpv/
+!mpv/nitida_1.glsl
+!mpv/pulita_1.glsl
+!mpv/pulita_2.glsl
+!mpv/specchia.glsl
+!mpv/LGPL-3.0.txt
+!mpv/GPL-3.0.txt
